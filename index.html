@@ -43,39 +43,33 @@
     <h1>Modelo 3D: Esqueleto humano</h1>
   </header>
 
-  <model-viewer
-    src="Esqueleto humano.glb"
-    alt="Modelo 3D del esqueleto humano con puntos de referencia sobre sus partes principales"
-    ar
-    ar-modes="webxr scene-viewer quick-look"
-    camera-controls
-    tone-mapping="neutral"
-    poster="poster.webp"
-    shadow-intensity="1"
-    shadow-softness="1"
-    exposure="2">
-
-    <button class="Hotspot" slot="hotspot-1" data-position="4.496688803434565m 62.86254120324722m 21.740249990918997m" data-normal="0.2041682683429411m 0.6611570558779261m 0.7219325908037937m" data-visibility-attribute="visible">
+  <model-viewer src="Esqueleto humano.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="0.0021393857937683745m 0.25576821194358657m 0.011279522680808882m" data-normal="0.15424509094294878m 0.5279542561886506m 0.8351483432853651m" data-visibility-attribute="visible">
         <div class="HotspotAnnotation">1. Cráneo</div>
-    </button><button class="Hotspot" slot="hotspot-2" data-position="20.163769968245493m -60.3119194114406m -21.434611999045515m" data-normal="-0.30790972697951624m -0.038557022048458435m 0.950633975871973m" data-visibility-attribute="visible">
-        <div class="HotspotAnnotation">2. Costillas</div>
-    </button><button class="Hotspot" slot="hotspot-3" data-position="50.80334847146641m -92.66080771897629m -5.420173221848607m" data-normal="-0.26972163687972406m -0.10855356394520432m 0.9568000639390221m" data-visibility-attribute="visible">
-        <div class="HotspotAnnotation">3. Brazo</div>
-    </button><button class="Hotspot" slot="hotspot-4" data-position="77.79043170722139m -182.6946412964094m 27.50444588298372m" data-normal="-0.3888807575012052m 0.5110146185741784m 0.7665740773394153m" data-visibility-attribute="visible">
-        <div class="HotspotAnnotation">4. Mano</div>
-    </button><button class="Hotspot" slot="hotspot-5" data-position="25.885087273021075m -252.89800964004638m 8.613527454920302m" data-normal="-0.2332938791335962m -0.05665236280192324m 0.9707545908970806m" data-visibility-attribute="visible">
-        <div class="HotspotAnnotation">5. Pierna</div>
-    </button><button class="Hotspot" slot="hotspot-6" data-position="30.559240384075387m -387.7400067307575m 28.696017201562796m" data-normal="0.6365683212133921m 0.7270101986252437m 0.25736538913079837m" data-visibility-attribute="visible">
-        <div class="HotspotAnnotation">6. Pie</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="0.02612051937770132m 0.21589009767172498m -0.001679562226638424m" data-normal="0.28391199356007457m 0.9491283259919179m 0.13619618464745625m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">2. Hombro</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="0.01822128998291484m 0.19186667269651952m 0.009904970374671553m" data-normal="0.9100907732296181m 0.06286950491995609m 0.4096122676793695m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">3. Costilla</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="0.03245696470215548m 0.16674263022122948m -0.010542108245930024m" data-normal="0.9539782190106709m 0.0940353260629673m 0.2847506191485108m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">4. Brazo</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="0.00019962146929915214m 0.16843358984031154m 0.003354583418737766m" data-normal="-0.03481113143143131m 0.9657281441279156m -0.2572106855628586m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">5. Columna vertebral</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="0.010928039146332608m 0.15229133108275916m -0.0013212276868867223m" data-normal="-0.49862549415639346m 0.3984047134219822m 0.7698352426983586m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">6. Cadera</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="0.016647980520521636m 0.11186691701400163m 0.006563425471807763m" data-normal="0.7801468110212291m -0.08285641147382078m 0.6200852911745992m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">7. Pierna</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="0.013262449385290342m 0.007049496801722732m 0.0057237930629121326m" data-normal="0.1734943533839883m 0.9221955307147018m 0.3456227892858071m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">8. Pie</div>
     </button>
-
-    <div class="progress-bar" slot="progress-bar">
+    <div class="progress-bar hide" slot="progress-bar">
         <div class="update-bar"></div>
     </div>
-
     <button slot="ar-button" id="ar-button">
-        Ver en tu espacio
+        View in your space
     </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
   </model-viewer>
 
   <script>
